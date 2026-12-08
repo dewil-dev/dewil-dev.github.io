@@ -1,215 +1,450 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en" data-theme="amoled">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Whytezz ROMs — Custom Android 17 ROMs for Redmi 13C &amp; POCO C65</title>
+<meta name="description" content="Independent Android 17 custom ROMs for Redmi 13C and POCO C65 (gale / gust): Evolution X, Project Infinity X, crDroid, RisingOS, DerpFest, VoltageOS, SuperiorOS and LineageOS — with boot images, checksums and install guides.">
+<meta name="author" content="dewil-dev">
+<link rel="canonical" href="https://dewil-dev.github.io/">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Whytezz ROMs">
+<meta property="og:title" content="Whytezz ROMs — Custom ROMs for Redmi 13C &amp; POCO C65">
+<meta property="og:description" content="Android 17 builds for gale / gust with matching boot images, checksums and device-specific install guides.">
+<meta property="og:url" content="https://dewil-dev.github.io/">
+<meta property="og:image" content="https://dewil-dev.github.io/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Whytezz ROMs — Custom ROMs for Redmi 13C and POCO C65">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Whytezz ROMs — Custom ROMs for Redmi 13C &amp; POCO C65">
+<meta name="twitter:description" content="Android 17 builds for gale / gust with matching boot images, checksums and install guides.">
+<meta name="twitter:image" content="https://dewil-dev.github.io/assets/img/og-image.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-sYvbhClOTJiYE4EUXewz+o7URgm/MQ5tYwljiStEerw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://github.com https://avatars.githubusercontent.com; connect-src https://api.github.com; base-uri 'self'; form-action 'none'; object-src 'none'">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://api.github.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+<script>(function(){try{var d=document.documentElement,s=localStorage.getItem('whytezz-theme')||'system',m={purple:'aurora',ocean:'midnight'};s=m[s]||s;if(['system','amoled','midnight','crimson','aurora','emerald','light'].indexOf(s)<0)s='system';d.dataset.themePref=s;d.dataset.theme=s==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'light':'amoled'):s;}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="module" src="assets/js/app.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Whytezz ROMs","url":"https://dewil-dev.github.io/","description":"Independent Android 17 custom ROMs for Redmi 13C and POCO C65 (gale / gust).","author":{"@type":"Person","name":"dewil-dev","url":"https://github.com/dewil-dev"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<html data-theme="amoled" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Whytezz Roms — independent Android development for Redmi 13C and POCO C65." name="description"/><title>Whytezz Roms — Android Release Center</title><link href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%23171b26%27/%3E%3Cpath d=%27M10 18l9 28 13-19 13 19 9-28%27 fill=%27none%27 stroke=%27%23c9baff%27 stroke-width=%275%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" rel="icon"/>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <!-- UI icons · 24px grid · 1.75 stroke -->
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5m0 0 5.5-5.5M5 12l5.5 5.5"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M8 16 16.5 7.5M9 7h8v8"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1.3-1.6-1.3-2.8 0-.9.7-1.5 1.6-1.5h2.1a4.3 4.3 0 0 0 4.3-4.3c0-3.7-3.8-6.7-8.5-6.7Z"/><circle cx="7.8" cy="11.5" r="1"/><circle cx="10.5" cy="7.8" r="1"/><circle cx="15" cy="8.3" r="1"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4.5 2.8 19.5h18.4L12 4.5Z"/><path d="M12 10v4m0 2.6v.1"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5m0-8.8v.1"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 5 6.2v5.3c0 4.3 2.9 7.6 7 9 4.1-1.4 7-4.7 7-9V6.2l-7-2.7Z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><path d="M9.5 3.5v3m5-3v3m-5 11v3m5-3v3M3.5 9.5h3m-3 5h3m11-5h3m-3 5h3"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><path d="M14 3.5H7.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8L14 3.5Z"/><path d="M14 3.5V8h4.5M11 7h1.5M11 9.5h1.5M11 12h1.5"/><rect x="10" y="14" width="3.5" height="3" rx=".8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 5.5a2 2 0 0 1 2-2h11.5v14H7a2 2 0 0 0-2 2v-14Z"/><path d="M5 19.5a2 2 0 0 0 2 2h11.5v-4M9 8h6"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.6"/><path d="M4 4v4.6h4.6M12 8v4.5l3 2"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="m7.5 10 2.5 2.5L7.5 15M12.5 15h4"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><rect x="7.5" y="7.5" width="9" height="12" rx="4.5"/><path d="M9.5 7.5a2.5 2.5 0 0 1 5 0M12 11v8.5M4 13h3.5m9 0H20M5 8l2.6 1.6M19 8l-2.6 1.6M5 19l2.8-1.8M19 19l-2.8-1.8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M3 19.5a6 6 0 0 1 12 0"/><path d="M15.5 5.2a3.5 3.5 0 0 1 0 6.6M17.5 14.2a6 6 0 0 1 3.5 5.3"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4.5l8 6.5v8.5a1 1 0 0 1-1 1h-4.5V15h-5v5.5H5a1 1 0 0 1-1-1V11Z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m20.5 16-5-5-8 8"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.7c-2.7.6-3.2-1.2-3.2-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.1-.3-4.4-1.1-4.4-4.7 0-1 .4-1.9 1-2.6-.1-.2-.4-1.2.1-2.5 0 0 .8-.3 2.6 1a9 9 0 0 1 4.8 0c1.8-1.3 2.6-1 2.6-1 .5 1.3.2 2.3.1 2.5.6.7 1 1.5 1 2.6 0 3.7-2.3 4.5-4.4 4.7.3.3.7.9.7 1.8v2.6c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5Z"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.7 4.2 2.9 11.1c-1.2.5-1.2 1.2-.2 1.5l4.6 1.4 1.7 5.4c.2.6.4.8.8.8.4 0 .6-.2.9-.4l2.2-2.1 4.6 3.4c.8.5 1.4.2 1.6-.8l3-14.1c.3-1.3-.5-1.8-1.4-1.4Zm-3.2 3.3-8 7.3-.3 3.3-1.3-4.3 9.2-5.8c.4-.3.8-.1.4.2v-.7Z"/></symbol>
 
-<style>
-:root{color-scheme:dark;--bg:#100e18;--panel:#1c1927;--ink:#f5f3fa;--muted:#b8b4c3;--accent:#d3baff;--line:#ffffff20;--glass:#ffffff08;--on:#14121a;--glow:#38285c}
-html[data-theme=amoled]{--bg:#000;--panel:#101012;--accent:#eee;--glow:#151515}html[data-theme=crimson]{--bg:#180911;--panel:#291621;--accent:#ffafc9;--glow:#4c1930}html[data-theme=ocean]{--bg:#06121f;--panel:#142638;--accent:#8bdbff;--glow:#143955}html[data-theme=emerald]{--bg:#061710;--panel:#142a21;--accent:#a2f5cf;--glow:#174936}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}button,select,summary{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}[hidden]{display:none!important}p{color:var(--muted);overflow-wrap:anywhere;margin:8px 0 16px}h1,h2,h3{line-height:1.2;letter-spacing:-.035em;margin:0}h2{font-size:27px}h3{font-size:21px}header{position:sticky;top:10px;z-index:10;margin:10px auto 0;padding:0 20px;max-width:1680px}header nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--panel) 94%,transparent);backdrop-filter:blur(12px)}.brand{font-weight:850;letter-spacing:-.04em;white-space:nowrap}.brand span{color:var(--muted)}.navlinks,.actions,.tags{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.navlinks a{font-size:13px;color:var(--muted);padding:8px}.navlinks a:hover,.rail-link:hover{color:var(--ink)}header label{font-size:0}header select,header button{font-size:12px}#menu{display:none}.dashboard{max-width:1640px;margin:auto;padding:32px 24px;display:grid;grid-template-columns:210px minmax(0,1fr) 220px;gap:28px;align-items:start}.dashboard main{min-width:0}.rail{position:sticky;top:100px;max-height:calc(100dvh - 120px);overflow:auto;scrollbar-width:thin}.rail .card{padding:16px;margin-bottom:12px}.rail h3{font-size:17px}.rail h2{font-size:20px;margin-bottom:12px}.rail-label,.eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.rail-link{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.rail-link small{display:block;color:var(--muted);font-size:11px}.rail-link:last-child{border:0}.catalog-heading{margin-top:16px}.device-symbol{width:44px;height:78px;border:2px solid var(--muted);border-radius:10px;display:grid;place-items:center;margin:14px 0;font-size:24px}.hero{padding-top:0}.intro{padding:14px 0 20px}.intro h1{font-size:clamp(42px,5vw,76px);letter-spacing:-.065em;margin:14px 0}.intro p{font-size:17px}.device{display:none}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.stat,.card{border:1px solid var(--line);border-radius:16px;background:var(--panel);min-width:0}.stat{padding:15px}.stat strong{display:block;font-size:17px}.stat span,.small{font-size:12px;color:var(--muted)}section{padding:24px 0}.grid,.roadmap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.mark{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--rom,var(--accent)) 13%,transparent);color:var(--rom,var(--accent));font-size:24px;font-weight:750}.status,.tags span{font-size:11px;border:1px solid var(--line);border-radius:7px;padding:4px 8px;color:var(--muted)}#releases .status{color:#a6f0c6;background:#54b88316}#releases [data-channel=beta] .status{color:#ffd69b;background:#e4a34218}.version{font-size:13px;color:var(--muted);margin-top:5px}.btn,.asset{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;font-weight:600;background:var(--glass)}.primary,.asset.rom{background:var(--accent);color:var(--on)}.asset.rom{background:var(--rom,var(--accent));grid-column:1/-1;min-height:48px}.asset{justify-content:space-between;overflow-wrap:anywhere}.asset small{font-size:11px;white-space:nowrap;color:inherit;opacity:.85}.assets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:16px 0}.actions .release{background:var(--glass);color:var(--ink)}.btn:hover,.asset:hover{border-color:var(--accent);filter:brightness(1.12)}#releases article{border-top:2px solid var(--rom);display:flex;flex-direction:column}#releases article .assets{margin-top:auto;padding-top:16px}#releases article .tags{margin-bottom:4px}#evo{--rom:#91baff}#infinity,#infinity-stable{--rom:#c4a0ff}#lineage{--rom:#67e1d2}#superior{--rom:#ffbd82}#voltage{--rom:#f4a1e9}#derpfest{--rom:#ff9db5}#rising{--rom:#8ee6ba}#crdroid{--rom:#85baff}.release-heading{grid-column:1/-1;font-size:19px;margin:18px 0 0;padding-bottom:10px;border-bottom:1px solid var(--line)}#stable-heading{color:#a6f0c6}#beta-heading{color:#ffd69b}.toolbar{display:flex;gap:10px;margin:16px 0}#search{flex:1;width:100%}#filter{max-width:48%}details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}summary{font-weight:600;font-size:13px}.notes{white-space:pre-wrap;max-height:320px;overflow:auto}.notice{border-left:3px solid var(--accent);padding:12px;background:var(--glass)}.profile{text-align:center}.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover}.profile .actions{justify-content:center}.copyline{display:flex;flex-wrap:wrap;gap:10px;align-items:center}code{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:12px;text-align:center}.mobile-dock{display:none}.skip-link{position:absolute;left:12px;top:-100px;z-index:30;background:var(--accent);color:var(--on);padding:12px}.skip-link:focus{top:12px}
-@media(max-width:1350px){.dashboard{grid-template-columns:185px minmax(0,1fr);gap:22px}.right-rail{grid-column:2;position:static;max-height:none}.right-rail .profile{display:flex;align-items:center;text-align:left;gap:18px}.right-rail .actions{justify-content:flex-start}}@media(max-width:1000px){.dashboard{grid-template-columns:1fr;max-width:850px}.left-rail{display:none}.right-rail{grid-column:1}.navlinks{display:none;width:100%;order:5}.navlinks.open{display:flex}header nav{flex-wrap:wrap}#menu{display:block}}@media(max-width:640px){header{padding:0 10px}header nav{gap:8px;padding:10px}.brand{font-size:13px}header select{max-width:110px}.dashboard{padding:18px 14px;gap:12px}.grid,.roadmap{grid-template-columns:1fr}.card{padding:16px}.stat{padding:10px}.stat strong{font-size:14px}.stat span{font-size:11px}.mobile-dock{display:flex;position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:12px;right:12px;z-index:12;justify-content:space-around;background:var(--panel);border:1px solid var(--line);border-radius:16px}.mobile-dock a{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;min-height:56px;font-size:20px}.mobile-dock span{font-size:11px}body{padding-bottom:80px}.toolbar{flex-wrap:wrap}#filter{max-width:100%}.right-rail .profile{flex-wrap:wrap}.asset{padding:8px;font-size:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-</style><style id="winter-style">
-#winter-panel{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:12px 0 20px;padding:18px 22px;border:1px solid #bceaff55;border-radius:22px;background:radial-gradient(ellipse at 95% 0%,#83d8ff30,transparent 70%),linear-gradient(120deg,#ffffff12,#ffffff04);box-shadow:inset 0 1px 0 #ffffff40,0 8px 30px #82d8ff12}
-#winter-panel small{display:block;color:var(--muted);letter-spacing:1.4px;font-size:10px}#winter-panel strong{font-size:23px;color:var(--ink)}#winter-clock{font-variant-numeric:tabular-nums;font-size:16px;color:var(--accent)}#winter-toggle{font-size:12px;white-space:nowrap}
-.winter .brand{position:relative}.winter .brand::after{content:'🎅';position:absolute;left:-12px;top:-19px;font-size:23px;transform:rotate(-22deg);pointer-events:none}
-#winter-lights{display:none;position:absolute;top:-5px;left:5%;right:5%;height:12px;justify-content:space-between;pointer-events:none;border-top:1px solid #a9c9b855}.winter #winter-lights{display:flex}#winter-lights i{width:7px;height:10px;border-radius:50%;background:var(--bulb);box-shadow:0 0 9px var(--bulb);transform:translateY(2px)}
-#winter-snow{display:none;position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden}.winter #winter-snow{display:block}#winter-snow i{position:absolute;top:-15px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#e9f8ff;opacity:var(--o);animation:winter-fall var(--t) linear infinite;animation-delay:var(--d)}@keyframes winter-fall{to{transform:translate3d(35px,105vh,0)}}
-.winter #releases article{box-shadow:inset 0 1px 1px #d6f5ff45,0 14px 38px #0005,0 0 18px #bceaff0c}.winter-off #winter-panel{background:var(--glass);box-shadow:none;border-color:var(--line)}.winter-off #winter-message,.winter-off #winter-clock{display:none}
-@media(max-width:800px){#winter-snow i:nth-child(n+19),#winter-lights i:nth-child(2n){display:none}#winter-panel{padding:14px 16px;gap:10px}}@media(prefers-reduced-motion:reduce){#winter-snow{display:none!important}}
-</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><div aria-hidden="true" id="winter-snow"></div><header><nav class="wrap"><div aria-hidden="true" id="winter-lights"></div><a class="brand" href="#">WHYTEZZ <span>/ ROMS</span></a><div class="navlinks"><a href="#releases">Releases</a><a href="#support">Support</a><a href="#about">Maintainer</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div><label>Theme <select aria-label="Color theme" id="theme"><option value="purple">Midnight Purple</option><option selected="" value="amoled">AMOLED</option><option value="crimson">Hu Tao Crimson</option><option value="ocean">Ocean Blue</option><option value="emerald">Emerald</option></select></label><button aria-expanded="false" aria-label="Navigation" id="menu">☰</button></nav></header><div class="dashboard"><aside aria-label="Devices and development" class="rail left-rail"><div class="card"><div class="rail-label">Supported devices</div><div aria-hidden="true" class="device-symbol">17</div><h3>Redmi 13C<br/>POCO C65</h3><p>gale / gust · MediaTek Helio G85</p><a class="rail-link" href="#releases">Available builds <small>Android 17 · Linux 4.19</small></a></div><div class="card"><div class="rail-label">ROM CATALOG</div><div class="rail-label catalog-heading">Stable Releases</div><a class="rail-link" href="#evo">Evolution X 12.4<small>Release</small></a><a class="rail-link" href="#infinity-stable">Infinity X 4.3<small>Release</small></a><a class="rail-link" href="#crdroid">crDroid 13<small>Release</small></a><div class="rail-label catalog-heading">Public Betas</div><a class="rail-link" href="#rising">RisingOS 9<small>Vanilla Beta</small></a><a class="rail-link" href="#derpfest">DerpFest 17<small>Vanilla / GApps Beta</small></a><a class="rail-link" href="#voltage">VoltageOS 6.4<small>Public Beta</small></a><a class="rail-link" href="#superior">SuperiorOS 17<small>Beta</small></a><a class="rail-link" href="#lineage">LineageOS 24<small>Beta</small></a></div><div class="card"><div class="rail-label">Resources</div><a class="rail-link" href="#support">Installation &amp; support</a><a class="rail-link" href="https://github.com/dewil-dev/kernel_xiaomi_gale">Kernel source ↗</a><a class="rail-link" href="https://t.me/whytezz_roms">Community ↗</a></div></aside><main id="main-content"><section class="wrap hero" id="home"><div class="hero-grid"><div class="intro"><div class="eyebrow">Independent Android development</div><h1>Android.<br/>On your terms.</h1><p>Custom ROMs for Redmi 13C and POCO C65.</p><div class="actions"><a class="btn primary" href="#releases">Browse builds <span>↗</span></a><a class="btn" href="https://t.me/whytezz_roms">Community</a></div></div><div class="device glass"><div class="device-top"><span>SUPPORTED DEVICES</span><span class="dot"></span></div><div aria-hidden="true" class="device-art"><div class="phone back"><i></i><i></i></div><div class="phone front"><i></i><strong>17</strong><small>ANDROID</small></div></div><div class="device-bottom"><strong>Redmi 13C / POCO C65</strong><span>gale · gust</span></div></div></div><div id="winter-panel"><div id="winter-message"><small>WHYTEZZ · WINTER EDITION</small><strong>Happy holidays! ✨</strong><div aria-label="Countdown to New Year" id="winter-clock"></div></div><button aria-pressed="true" id="winter-toggle" type="button">❄ Winter: on</button></div><div class="stats"><div class="stat"><strong>Android 17</strong><span>Platform</span></div><div class="stat"><strong>Linux 4.19</strong><span>Kernel</span></div><div class="stat"><strong>8 ROMs</strong><span>Available projects</span></div></div></section><section class="wrap" id="releases"><h2>Available builds</h2><p class="small" id="sync" role="status">Saved release information · checking GitHub…</p><div class="toolbar"><input aria-label="Search ROMs" id="search" placeholder="Search ROMs…" type="search"/><select aria-label="Filter projects" id="filter"><option value="all">All projects</option><option value="development">In development</option><option value="beta">Public betas</option><option value="stable">Releases only</option></select></div><p hidden="" id="empty">No matching releases.</p><div class="grid"><h3 class="release-heading" id="stable-heading">Stable Releases</h3>
-<article class="card" id="evo"><div class="top"><div class="mark">X</div><span class="status">Release</span></div><h3>Evolution X</h3><div class="version">12.4 · Android 17</div><p>Feature-rich Android with extensive personalization.</p><div class="tags"><span>Vanilla</span><span>Unofficial</span><span>4.19 kernel</span></div><div class="assets"><a class="asset rom" href="https://github.com/dewil-dev/evolution_gale_releases/releases/download/v12.4/EvolutionX-17.0-20261201-gale-12.4-Vanilla-Unofficial.zip"><strong>Download ROM ↓</strong><small>1.35 GiB</small></a><a class="asset" href="https://github.com/dewil-dev/evolution_gale_releases/releases/download/v12.4/boot.img"><strong>Boot ↓</strong><small>64 MiB</small></a><a class="asset" href="https://github.com/dewil-dev/evolution_gale_releases/releases/download/v12.4/dtbo.img"><strong>DTBO ↓</strong><small>8 MiB</small></a><a class="asset" href="https://github.com/dewil-dev/evolution_gale_releases/releases/download/v12.4/EvolutionX-17.0-20261201-gale-12.4-Vanilla-Unofficial.zip.sha256sum"><strong>ROM SHA-256 ↓</strong><small></small></a><a class="asset" href="https://github.com/dewil-dev/evolution_gale_releases/releases/download/v12.4/images.sha256sum"><strong>Image checksums ↓</strong><small></small></a></div><div class="actions"><a class="btn primary release" href="https://github.com/dewil-dev/evolution_gale_releases/releases/tag/v12.4">View release ↗</a><a class="btn" href="https://github.com/dewil-dev/evolution_gale_releases/releases">All builds</a><a class="btn" href="https://github.com/dewil-dev/evolution_gale_releases/blob/main/INSTALLATION.md">Install guide</a></div><p class="small date">Published December 1, 2026</p><details><summary>Release notes</summary><p class="notes">See the GitHub release for full release notes.</p></details></article>
-<article class="card" id="infinity-stable">
-<div class="top">
-<div class="mark">∞</div>
-<span class="status">Release</span>
-</div>
-<h3>Project Infinity X</h3>
-<div class="version">4.3 · Android 17</div>
-<p>Updated Infinity X experience with the December 2026 security patch and refreshed ROM sources.</p>
-<div class="tags">
-<span>Vanilla</span>
-<span>Unofficial</span>
-<span>4.19 kernel</span>
-<span>December SPL</span>
-</div>
-<div class="assets">
-<a class="asset rom" href="https://github.com/dewil-dev/infinity_gale_releases/releases/download/v4.3/Project_Infinity-X-4.3-gale-06.12.2026-VANILLA-UNOFFICIAL.zip"><strong>Download ROM ↓</strong><small>1.30 GiB</small></a>
-<a class="asset" href="https://github.com/dewil-dev/infinity_gale_releases/releases/download/v4.3/boot.img"><strong>Boot ↓</strong><small>64 MiB</small></a>
-<a class="asset" href="https://github.com/dewil-dev/infinity_gale_releases/releases/download/v4.3/dtbo.img"><strong>DTBO ↓</strong><small>8 MiB</small></a>
-<a class="asset" href="https://github.com/dewil-dev/infinity_gale_releases/releases/download/v4.3/SHA256SUMS"><strong>Checksums ↓</strong><small></small></a>
-</div>
-<div class="actions">
-<a class="btn primary release" href="https://github.com/dewil-dev/infinity_gale_releases/releases/tag/v4.3">View release ↗</a>
-<a class="btn" href="https://github.com/dewil-dev/infinity_gale_releases/releases/tag/v4.2">Previous 4.2 Release</a>
-<a class="btn" href="https://github.com/dewil-dev/infinity_gale_releases/releases">All builds</a>
-<a class="btn" href="https://github.com/dewil-dev/infinity_gale_releases/blob/main/INSTALLATION.md">Install guide</a>
-</div>
-<p class="small date">Published December 6, 2026</p>
-<details>
-<summary>Release notes</summary>
-<p class="notes">## Release Information
+  <!-- ROM glyphs · original abstract marks, not official logos -->
+  <symbol id="g-whytezz" viewBox="0 0 24 24"><path d="M3.5 6.5 7.6 17.5 12 9.6l4.4 7.9 4.1-11"/></symbol>
+  <symbol id="g-evo" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6l-4.3 4.3M10.3 13.7 6 18"/></symbol>
+  <symbol id="g-infinity" viewBox="0 0 24 24"><path d="M12 12c-1.9-2.5-3.5-4-5.4-4a4 4 0 1 0 0 8c1.9 0 3.5-1.5 5.4-4Zm0 0c1.9 2.5 3.5 4 5.4 4a4 4 0 1 0 0-8c-1.9 0-3.5 1.5-5.4 4Z"/></symbol>
+  <symbol id="g-crdroid" viewBox="0 0 24 24"><path d="M10.5 8.6a4 4 0 1 0 0 6.8M14.5 16.5v-5c0-1.7 1.3-3 3-3h1"/></symbol>
+  <symbol id="g-rising" viewBox="0 0 24 24"><path d="M3.5 17h17M7 17a5 5 0 0 1 10 0M12 5v2.5M5.8 9.3l1.6 1.4M18.2 9.3l-1.6 1.4"/></symbol>
+  <symbol id="g-derp" viewBox="0 0 24 24"><path d="M7 5.5h4a6.5 6.5 0 0 1 0 13H7v-13Z"/><circle fill="currentColor" stroke="none" cx="11" cy="12" r="1.6"/></symbol>
+  <symbol id="g-voltage" viewBox="0 0 24 24"><path d="M13.5 3 5.5 13.5h6L10.5 21l8-10.5h-6l1-7.5Z"/></symbol>
+  <symbol id="g-superior" viewBox="0 0 24 24"><path d="M16.5 7.6C15.6 6.3 14 5.5 12 5.5c-2.6 0-4.5 1.3-4.5 3.2 0 4 9 2.4 9 6.6 0 1.9-1.9 3.2-4.5 3.2-2 0-3.7-.8-4.6-2.2"/></symbol>
+  <symbol id="g-lineage" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M2.5 12h4.3m10.4 0h4.3"/><circle fill="currentColor" stroke="none" cx="2.8" cy="12" r=".9"/><circle fill="currentColor" stroke="none" cx="21.2" cy="12" r=".9"/></symbol>
+  <symbol id="g-axion" viewBox="0 0 24 24"><path d="m5.5 19.5 6.5-15 6.5 15M8.4 13h7.2"/></symbol>
+</svg>
 
-- Android 17
-- December 2026 security patch (2026-12-01)
-- Project Infinity X 4.3
-- Unofficial Vanilla build
-- Redmi 13C / POCO C65 (gale/gust)
-- Linux 4.19.325 Mayuri kernel
-- Maintainer: dewil-dev
-- Build date: December 6, 2026
+<div class="atmosphere" aria-hidden="true"><i></i><i></i></div>
+<div class="snow" id="snow" aria-hidden="true"></div>
 
-## ROM Changelog
+<header class="site-header" id="site-header">
+  <div class="header-inner container">
+    <a class="brand" href="#/" aria-label="Whytezz ROMs — home">
+      <span class="brand-mark"><svg><use href="#g-whytezz"/></svg></span>
+      <span class="brand-word">Whytezz<span>ROMs</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#roms" data-nav="roms">ROMs</a>
+      <a href="#install" data-nav="install">Install</a>
+      <a href="#roadmap" data-nav="roadmap">Roadmap</a>
+      <a href="#faq" data-nav="faq">FAQ</a>
+      <a href="#community" data-nav="community">Community</a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-trigger" id="open-search" type="button" aria-haspopup="dialog" aria-controls="search-dialog">
+        <svg class="ic"><use href="#i-search"/></svg><span class="st-label">Search ROMs</span><kbd>/</kbd>
+      </button>
+      <div class="pop-anchor">
+        <button class="icon-btn" id="theme-btn" type="button" aria-label="Appearance" aria-expanded="false" aria-controls="theme-menu">
+          <svg class="ic"><use href="#i-palette"/></svg>
+        </button>
+        <div class="popover theme-pop" id="theme-menu" role="dialog" aria-label="Appearance" hidden>
+          <p class="pop-label" id="theme-label">Theme</p>
+          <div class="theme-grid" role="radiogroup" aria-labelledby="theme-label" id="theme-grid"></div>
+          <div class="pop-sep"></div>
+          <label class="switch-row">
+            <span class="sr-text"><span>Winter effects</span><small>Snow and New Year countdown</small></span>
+            <input type="checkbox" id="winter-toggle" role="switch">
+            <span class="switch" aria-hidden="true"></span>
+          </label>
+        </div>
+      </div>
+      <a class="icon-btn hide-sm" href="https://github.com/dewil-dev" aria-label="dewil-dev on GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+      <a class="btn btn-sm btn-soft hide-md" href="https://t.me/whytezz_roms"><svg class="ic"><use href="#i-telegram"/></svg>Telegram</a>
+      <button class="icon-btn show-md" id="menu-btn" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-controls="mobile-menu">
+        <svg class="ic"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="garland" aria-hidden="true"></div>
+</header>
 
-- December 2026 Android security patch
-- Improved refresh rate management
-- Improved idle power consumption
-- Gaming compatibility improvements
-- Updated Dialer with Material 3 Expressive design
-- Refreshed Messaging app interface
-- Redesigned OTA Updater
-- Restored LHDC support on compatible devices
-- Updated Weather interface and AQI support
-- Improved background music playback
-- Extended Monet color customization
-- Additional gesture customization options
-- Notification blur fixes
-- App Lock improvements
-- Three new screen-off animations
+<dialog class="sheet" id="mobile-menu" aria-label="Menu">
+  <div class="sheet-head">
+    <span class="brand-word">Whytezz<span>ROMs</span></span>
+    <button class="icon-btn" type="button" data-close aria-label="Close menu"><svg class="ic"><use href="#i-close"/></svg></button>
+  </div>
+  <nav class="sheet-nav" aria-label="Mobile">
+    <a href="#roms">ROMs<svg class="ic"><use href="#i-arrow"/></svg></a>
+    <a href="#install">Install &amp; support<svg class="ic"><use href="#i-arrow"/></svg></a>
+    <a href="#roadmap">Roadmap<svg class="ic"><use href="#i-arrow"/></svg></a>
+    <a href="#faq">FAQ<svg class="ic"><use href="#i-arrow"/></svg></a>
+    <a href="#community">Community &amp; credits<svg class="ic"><use href="#i-arrow"/></svg></a>
+  </nav>
+  <div class="sheet-links">
+    <a class="btn btn-primary" href="https://t.me/whytezz_roms"><svg class="ic"><use href="#i-telegram"/></svg>Join Telegram</a>
+    <a class="btn btn-ghost" href="https://github.com/dewil-dev"><svg class="ic"><use href="#i-github"/></svg>GitHub</a>
+  </div>
+</dialog>
 
-These are upstream ROM changes. Feature availability may vary by device.
+<main id="main" tabindex="-1">
+  <div class="view" id="view-home">
 
-[Upstream changelog](https://t.me/projectinfinityx/2050)
+    <!-- ============================================================ HERO -->
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Android. On your terms.</p>
+        <h1 id="hero-title">Custom ROMs for <span class="grad">Redmi&nbsp;13C &amp; POCO&nbsp;C65</span></h1>
+        <p class="lede">Independent Android 17 builds for <span class="mono">gale</span> and <span class="mono">gust</span> — each with matching boot images, checksums and release notes, maintained by <a href="https://github.com/dewil-dev">dewil-dev</a>.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#roms">Explore ROMs<svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/whytezz_roms"><svg class="ic"><use href="#i-telegram"/></svg>Join Telegram</a>
+        </div>
+        <a class="latest-mobile" id="latest-mobile" href="#roms" aria-label="Latest build" hidden></a>
+        <dl class="spec-row">
+          <div><dt>Devices</dt><dd>Redmi 13C · POCO C65</dd></div>
+          <div><dt>Codenames</dt><dd class="mono">gale / gust</dd></div>
+          <div><dt>Platform</dt><dd>Android 17</dd></div>
+          <div><dt>Kernel</dt><dd class="mono">Linux 4.19.325</dd></div>
+        </dl>
+        <p class="season-chip" id="season-chip" hidden><svg class="ic"><use href="#i-snow"/></svg><span>Winter edition</span><span class="mono" id="countdown"></span></p>
+      </div>
 
-## Device Changelog
+      <div class="hero-stage">
+        <div class="hero-visual" aria-hidden="true">
+          <div class="ring r1"></div>
+          <div class="ring r2"><div class="orbit" id="orbit"></div></div>
+          <div class="ring r3"></div>
+          <div class="phone">
+            <div class="phone-screen">
+              <span class="ps-notch"></span>
+              <div class="ps-status"><span class="mono">gale</span><span class="ps-dots"><i></i><i></i><i></i></span></div>
+              <div class="ps-center"><span class="ps-17">17</span><span class="ps-label">Android</span></div>
+              <div class="ps-tiles"><i class="on"></i><i></i><i></i><i></i></div>
+              <div class="ps-boot"><i></i></div>
+            </div>
+          </div>
+          <div class="term">
+            <div class="term-bar"><i></i><i></i><i></i></div>
+            <code><b>$</b> fastboot flash boot boot.img</code>
+            <code class="ok">OKAY</code>
+            <code><b>$</b> adb sideload rom.zip</code>
+            <code class="dim">Total xfer: 1.00x</code>
+          </div>
+        </div>
+        <a class="latest-card" id="latest-card" href="#roms" aria-label="Latest build" hidden></a>
+      </div>
+    </section>
 
-- Updated to Project Infinity X 4.3
-- Synced with the latest ROM sources at build time
-- Retained device and kernel sources from version 4.2
-- ZIP integrity and SHA256 verified
+    <!-- ========================================================= CATALOG -->
+    <section class="section container" id="roms" aria-labelledby="roms-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Catalog</p>
+          <h2 id="roms-title">Choose your ROM</h2>
+        </div>
+        <p class="sync" id="sync-status" role="status" data-level="loading"><span class="sync-dot" aria-hidden="true"></span><span class="sync-text">Showing saved release data · checking GitHub…</span></p>
+      </div>
 
-## Tested and Working
+      <div class="toolbar" role="search">
+        <label class="field search-field">
+          <svg class="ic"><use href="#i-search"/></svg>
+          <input id="q" type="search" placeholder="Search ROM, version, kernel or file…" autocomplete="off" spellcheck="false" aria-label="Search ROMs">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <div class="seg" id="channel-seg" role="radiogroup" aria-label="Release channel"></div>
+        <div class="toolbar-end">
+          <div class="pop-anchor">
+            <button class="btn btn-ghost btn-md" id="filter-btn" type="button" aria-expanded="false" aria-controls="filter-pop">
+              <svg class="ic"><use href="#i-sliders"/></svg>Filters<span class="badge-count" id="filter-count" hidden></span>
+            </button>
+            <div class="popover filter-pop" id="filter-pop" role="dialog" aria-label="Filters" hidden></div>
+          </div>
+          <label class="field select-field">
+            <span class="sr-only">Sort by</span>
+            <select id="sort">
+              <option value="recommended">Recommended</option>
+              <option value="newest">Latest build</option>
+              <option value="name">Name (A–Z)</option>
+              <option value="size">Download size</option>
+            </select>
+            <svg class="ic"><use href="#i-chevron"/></svg>
+          </label>
+        </div>
+      </div>
+      <div class="chips" id="active-filters" hidden></div>
+      <p class="sr-only" id="result-count" aria-live="polite"></p>
 
-- Fingerprint
-- Face Unlock
-- NFC
-- VoLTE
-- Double Tap to Wake
-- Double Tap to Sleep
-- GApps compatibility
-- Priestess Kernel + KernelSU compatibility confirmed
+      <div class="rom-list" id="rom-list">
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+        <div class="rom-row skeleton" aria-hidden="true"><span class="sk sk-mark"></span><span class="sk sk-line"></span><span class="sk sk-line short"></span><span class="sk sk-btn"></span></div>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <svg class="ic"><use href="#i-search"/></svg>
+        <p><strong>No ROMs match these filters.</strong><span>Try a different search or clear the filters.</span></p>
+        <button class="btn btn-ghost btn-md" type="button" data-reset-filters>Clear filters</button>
+      </div>
+      <p class="callout"><svg class="ic"><use href="#i-alert"/></svg><span><strong>Before flashing:</strong> an unlocked bootloader is required. Back up your data, and use the ROM and images from the same release.</span></p>
+    </section>
 
-## Notes
+    <!-- ========================================================= INSTALL -->
+    <section class="section container" id="install" aria-labelledby="install-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Install &amp; support</p>
+          <h2 id="install-title">Flash with confidence</h2>
+        </div>
+        <p class="section-note">Every ROM links its own device-specific guide. Clean installation erases personal data.</p>
+      </div>
 
-- Clean installation recommended.
-- Back up your data before flashing.
-- Vanilla build without preinstalled GApps or root.
+      <div class="install-grid">
+        <article class="panel checklist">
+          <h3>Before you start</h3>
+          <ul class="ticks">
+            <li>Unlocked bootloader — and never relock it while using these builds.</li>
+            <li>Latest Android Platform Tools (ADB &amp; Fastboot), a PC and a reliable USB cable.</li>
+            <li>At least 50% battery.</li>
+            <li>A full backup of your personal data.</li>
+            <li>The ROM ZIP, <span class="mono">boot.img</span> and <span class="mono">dtbo.img</span> from the <em>same</em> release.</li>
+          </ul>
+          <p class="fine">Collected from the requirements in the published installation guides.</p>
+        </article>
 
-## Known Issues
+        <article class="panel guides">
+          <h3>Installation guides</h3>
+          <div class="guide-list" id="guide-list"></div>
+        </article>
 
-No known issues reported during testing.
+        <article class="panel tool">
+          <span class="tool-ic"><svg class="ic"><use href="#i-shield"/></svg></span>
+          <h3>Verify a download</h3>
+          <p>Download the matching SHA-256 file from the same release, then run (replace <span class="mono">SHA256SUMS</span> with the actual checksum file name if needed):</p>
+          <div class="cmd"><code>sha256sum -c SHA256SUMS</code><button class="copy" type="button" data-copy="sha256sum -c SHA256SUMS" aria-label="Copy command"><svg class="ic"><use href="#i-copy"/></svg></button></div>
+        </article>
 
-## Credits
+        <article class="panel tool">
+          <span class="tool-ic"><svg class="ic"><use href="#i-bug"/></svg></span>
+          <h3>Report a bug</h3>
+          <p>Include your device codename, ROM version, kernel, steps to reproduce and logs. Remove personal information before sharing.</p>
+          <div class="cmd"><code>adb logcat -d &gt; logcat.txt</code><button class="copy" type="button" data-copy="adb logcat -d > logcat.txt" aria-label="Copy command"><svg class="ic"><use href="#i-copy"/></svg></button></div>
+          <a class="link-arrow" href="https://t.me/whytezz_roms">Report in the community<svg class="ic"><use href="#i-external"/></svg></a>
+        </article>
 
-- Project Infinity X
-- LineageOS
-- Mayuri-Chan
-- Chizuui
+        <article class="panel tool">
+          <span class="tool-ic"><svg class="ic"><use href="#i-chip"/></svg></span>
+          <h3>Optional GApps &amp; root</h3>
+          <p>Vanilla builds do not include Google Apps. DerpFest also offers a dedicated GApps edition. Compatible Android 17 GApps and the tested Priestess KernelSU kernel are optional — check each release's notes. The default kernel remains Mayuri.</p>
+          <div class="link-stack">
+            <a class="link-arrow" href="https://github.com/dewil-dev/infinity_gale_releases/blob/main/ROOT_AND_KERNEL.md">Root &amp; custom kernel guide<svg class="ic"><use href="#i-external"/></svg></a>
+            <a class="link-arrow" href="https://t.me/identify_lab">Ask the maintainer<svg class="ic"><use href="#i-external"/></svg></a>
+          </div>
+        </article>
 
-## Links
+        <article class="panel tool">
+          <span class="tool-ic"><svg class="ic"><use href="#i-terminal"/></svg></span>
+          <h3>Source &amp; development</h3>
+          <p>Device development, kernel fixes and release history are public on GitHub.</p>
+          <div class="link-stack">
+            <a class="link-arrow" href="https://github.com/dewil-dev/kernel_xiaomi_gale">Kernel source · kernel_xiaomi_gale<svg class="ic"><use href="#i-external"/></svg></a>
+            <a class="link-arrow" href="https://github.com/dewil-dev">All repositories<svg class="ic"><use href="#i-external"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-- [Website](https://dewil-dev.github.io)
-- [Telegram Channel](https://t.me/whytezz_roms)
-- [Maintainer](https://t.me/identify_lab)
+    <!-- ========================================================= ROADMAP -->
+    <section class="section container" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Roadmap</p>
+          <h2 id="roadmap-title">In development</h2>
+        </div>
+        <p class="section-note" id="roadmap-note"></p>
+      </div>
+      <div class="roadmap" id="roadmap-list"></div>
+    </section>
 
-## Installation Guide
+    <!-- ============================================================= FAQ -->
+    <section class="section container narrow" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Will installation erase my data?<svg class="ic"><use href="#i-chevron"/></svg></summary>
+          <div class="faq-body"><p>A clean installation requires formatting data. Back up your files first and follow the release-specific guide.</p></div>
+        </details>
+        <details>
+          <summary>Are Google apps or root included?<svg class="ic"><use href="#i-chevron"/></svg></summary>
+          <div class="faq-body"><p>DerpFest GApps includes Google Apps. Vanilla editions do not. Root is not included in these builds. Check the Telegram release for crDroid details, and check the release guide before installing optional GApps or a root kernel.</p></div>
+        </details>
+        <details>
+          <summary>What is the difference between Release, Beta and Experimental?<svg class="ic"><use href="#i-chevron"/></svg></summary>
+          <div class="faq-body"><p><strong>Release</strong> builds are published as regular GitHub releases. <strong>Beta</strong> builds are GitHub pre-releases intended for testing — read their testing status and known issues first. <strong>Experimental</strong> builds (for example kernel test builds) are for debugging only and are listed in a ROM's release history.</p></div>
+        </details>
+        <details>
+          <summary>Can I relock my bootloader?<svg class="ic"><use href="#i-chevron"/></svg></summary>
+          <div class="faq-body"><p>No. Keep the bootloader unlocked while using these unofficial builds.</p></div>
+        </details>
+        <details>
+          <summary>How do I collect logs?<svg class="ic"><use href="#i-chevron"/></svg></summary>
+          <div class="faq-body">
+            <p>With USB debugging enabled, reproduce the issue and run:</p>
+            <div class="cmd"><code>adb logcat -d &gt; logcat.txt</code><button class="copy" type="button" data-copy="adb logcat -d > logcat.txt" aria-label="Copy command"><svg class="ic"><use href="#i-copy"/></svg></button></div>
+            <p>Remove personal information before sharing.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How do I verify a download?<svg class="ic"><use href="#i-chevron"/></svg></summary>
+          <div class="faq-body">
+            <p>Download the matching SHA-256 file from the same release. Run the following command on Linux, replacing <span class="mono">SHA256SUMS</span> with the actual checksum filename if necessary:</p>
+            <div class="cmd"><code>sha256sum -c SHA256SUMS</code><button class="copy" type="button" data-copy="sha256sum -c SHA256SUMS" aria-label="Copy command"><svg class="ic"><use href="#i-copy"/></svg></button></div>
+            <p>Each file on a ROM's page also shows the SHA-256 digest published by GitHub.</p>
+          </div>
+        </details>
+      </div>
+    </section>
 
-[Flashing instructions](https://github.com/dewil-dev/infinity_gale_releases/blob/main/INSTALLATION.md)
-</p>
-</details>
-</article>
-<article class="card" id="crdroid"><div class="top"><div class="mark">cr</div><span class="status">Release</span></div><h3>crDroid</h3><div class="version">13 · Android 17</div><p>Custom Android experience · distributed through Telegram.</p><div class="tags"><span>Telegram release</span><span>Android 17</span></div><div class="assets"><a class="asset rom" href="https://t.me/whytezz_files/36?single"><strong>Download via Telegram ↗</strong></a></div><div class="actions"><a class="btn" href="https://t.me/whytezz_files/30?single">Screenshots ↗</a></div><details><summary>Release notes</summary><p>See the original Telegram release for details.</p></details></article>
-<h3 class="release-heading" id="beta-heading">Public Betas</h3>
+    <!-- ======================================================= COMMUNITY -->
+    <section class="section container" id="community" aria-labelledby="community-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Community</p>
+          <h2 id="community-title">People behind the builds</h2>
+        </div>
+      </div>
+      <div class="community-grid" id="community-grid"></div>
+      <div class="tg-band">
+        <div>
+          <h3>Join Whytezz ROMs on Telegram</h3>
+          <p>Release announcements, testing and support for gale / gust.</p>
+        </div>
+        <div class="tg-actions">
+          <a class="btn btn-primary btn-lg" href="https://t.me/whytezz_roms"><svg class="ic"><use href="#i-telegram"/></svg>Join Telegram</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/whytezz_files">Files channel<svg class="ic"><use href="#i-external"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </div>
 
-<article class="card" data-channel="beta" id="rising">
-<div class="top">
-<div class="mark">R</div>
-<span class="status">Public Beta</span>
-</div>
-<h3>RisingOS</h3>
-<div class="version">9 Eleftheria · Android 17</div>
-<p>Initial community build · boot and hardware untested.</p>
-<div class="tags">
-<span>Vanilla</span>
-<span>Community</span>
-<span>4.19 kernel</span>
-</div>
-<div class="assets">
-<a class="asset rom" href="https://github.com/dewil-dev/rising_gale_releases/releases/download/v9-beta.1/RisingOS-9-261205-1925-VANILLA-COMMUNITY-gale-ota.zip"><strong>Download ROM ↓</strong><small>1.55 GiB</small></a>
-<a class="asset" href="https://github.com/dewil-dev/rising_gale_releases/releases/download/v9-beta.1/boot.img"><strong>Boot ↓</strong><small>64 MiB</small></a>
-<a class="asset" href="https://github.com/dewil-dev/rising_gale_releases/releases/download/v9-beta.1/dtbo.img"><strong>DTBO ↓</strong><small>8 MiB</small></a>
-<a class="asset" href="https://github.com/dewil-dev/rising_gale_releases/releases/download/v9-beta.1/SHA256SUMS"><strong>Checksums ↓</strong></a>
-</div>
-<div class="actions">
-<a class="btn primary release" href="https://github.com/dewil-dev/rising_gale_releases/releases/tag/v9-beta.1">View release ↗</a>
-<a class="btn" href="https://github.com/dewil-dev/rising_gale_releases/releases">All builds</a>
-</div>
-<p class="small date">Published December 5, 2026</p>
-<details>
-<summary>Release notes</summary>
-<p class="notes">Initial Vanilla Beta 1. Linux 4.19.325-cip133-st17-Mayuri. ZIP integrity and SHA256 verified. Boot and hardware functionality not tested yet.</p>
-</details>
-</article>
-<article class="card" data-channel="beta" id="derpfest">
-<div class="top">
-<div class="mark">D</div>
-<span class="status">Public Beta</span>
-</div>
-<h3>DerpFest</h3>
-<div class="version">17 · Android 17</div>
-<p>Feature-rich Android with Vanilla and integrated Google Apps editions.</p>
-<div class="tags">
-<span>Vanilla / GApps</span>
-<span>Unofficial</span>
-<span>4.19 kernel</span>
-</div>
-<div class="assets">
-<a class="asset rom" href="https://github.com/dewil-dev/derpfest_gale_releases/releases/download/v17-beta.1/DerpFest-v17-20261204-gale-UNOFFICIAL-Beta.zip">
-<strong>Download Vanilla ↓</strong><small>1.45 GiB</small>
-</a>
-<a class="asset rom" href="https://drive.google.com/open?id=1iXyIWKcy9YveQqCzqn1XMAg2v-IoFYrd">
-<strong>Download GApps ↗</strong><small>2.64 GiB</small>
-</a>
-<a class="asset" href="https://github.com/dewil-dev/derpfest_gale_releases/releases/tag/v17-beta.1">
-<strong>Vanilla images ↗</strong>
-</a>
-<a class="asset" href="https://github.com/dewil-dev/derpfest_gale_releases/releases/tag/v17-gapps-beta.1">
-<strong>GApps images ↗</strong>
-</a>
-</div>
-<div class="actions">
-<a class="btn primary release" href="https://github.com/dewil-dev/derpfest_gale_releases/releases/tag/v17-gapps-beta.1">GApps release ↗</a>
-<a class="btn" href="https://github.com/dewil-dev/derpfest_gale_releases/releases/tag/v17-beta.1">Vanilla release ↗</a>
-<a class="btn" href="https://github.com/dewil-dev/derpfest_gale_releases/releases">All builds</a>
-</div>
-<p class="small date">Updated December 5, 2026</p>
-<details>
-<summary>Release notes</summary>
-<p class="notes">Vanilla boot confirmed by a tester. Minor UI lag reported. GApps edition compiled successfully and upload verified; device testing pending. Native Face Unlock configured. Do not flash additional GApps on the GApps edition. Use matching boot and DTBO images.</p>
-</details>
-</article>
-<article class="card" data-channel="beta" id="voltage"><div class="top"><div class="mark">V</div><span class="status">Public Beta</span></div><h3>VoltageOS</h3><div class="version">6.4 · Android 17</div><p>Native Face Unlock, VoLTE and enforcing SELinux tested.</p><div class="tags"><span>Vanilla</span><span>Unofficial</span><span>4.19 kernel</span></div><div class="assets"><a class="asset rom" href="https://github.com/dewil-dev/voltage_gale_releases/releases/download/v6.4-beta.1/voltage-6.4-gale-20261203-2323-UNOFFICIAL.zip"><strong>Download ROM ↓</strong><small>1.16 GiB</small></a><a class="asset" href="https://github.com/dewil-dev/voltage_gale_releases/releases/download/v6.4-beta.1/boot.img"><strong>Boot ↓</strong><small>64 MiB</small></a><a class="asset" href="https://github.com/dewil-dev/voltage_gale_releases/releases/download/v6.4-beta.1/dtbo.img"><strong>DTBO ↓</strong><small>8 MiB</small></a><a class="asset" href="https://github.com/dewil-dev/voltage_gale_releases/releases/download/v6.4-beta.1/SHA256SUMS"><strong>Checksums ↓</strong><small></small></a></div><div class="actions"><a class="btn primary release" href="https://github.com/dewil-dev/voltage_gale_releases/releases/tag/v6.4-beta.1">View release ↗</a><a class="btn" href="https://github.com/dewil-dev/voltage_gale_releases/releases">All builds</a></div><p class="small date">Public beta</p><details><summary>Release notes</summary><p class="notes">AOD unavailable. AppOpHistoricalRegistry warning observed once after GApps and Priestess; disappeared after reboot. NFC and DT2W untested. GApps and KernelSU tested.</p></details></article>
-<article class="card" data-channel="beta" id="superior"><div class="top"><div class="mark">S</div><span class="status">Public Beta</span></div><h3>SuperiorOS</h3><div class="version">17.0 · Android 17</div><p>Customization and simplicity · beta.</p><div class="tags"><span>Vanilla</span><span>Unofficial</span><span>4.19 kernel</span></div><div class="assets"><a class="asset rom" href="https://github.com/dewil-dev/superior_gale_releases/releases/tag/v17.0-beta.1"><strong>Open downloads ↗</strong></a></div><div class="actions"><a class="btn primary release" href="https://github.com/dewil-dev/superior_gale_releases/releases/tag/v17.0-beta.1">View release ↗</a><a class="btn" href="https://github.com/dewil-dev/superior_gale_releases/releases">All builds</a></div><p class="small date">Public beta</p><details><summary>Release notes</summary><p class="notes">See the GitHub release for testing status.</p></details></article>
-<article class="card" data-channel="beta" id="lineage"><div class="top"><div class="mark">L</div><span class="status">Public Beta</span></div><h3>LineageOS</h3><div class="version">24.0 · Android 17</div><p>Clean Android · public beta.</p><div class="tags"><span>Vanilla</span><span>Unofficial</span><span>4.19 kernel</span></div><div class="assets"><a class="asset rom" href="https://github.com/dewil-dev/lineage_gale_releases/releases/tag/v24.0-beta.1"><strong>Open downloads ↗</strong></a></div><div class="actions"><a class="btn primary release" href="https://github.com/dewil-dev/lineage_gale_releases/releases/tag/v24.0-beta.1">View release ↗</a><a class="btn" href="https://github.com/dewil-dev/lineage_gale_releases/releases">All builds</a></div><p class="small date">Public beta</p><details><summary>Release notes</summary><p class="notes">See the GitHub release for testing status.</p></details></article></div><p class="notice">Unlocked bootloader required. Back up your data before flashing. Use the ROM and images from the same release.</p></section><section class="wrap" id="roadmap"><h2>In development</h2><p>Development snapshot · December 7, 2026. Five ROM projects are available as public betas, including DerpFest with Vanilla and GApps editions.</p><div class="roadmap"><article class="card project"><div class="top"><h3>AxionOS</h3><span class="status">Paused</span></div><p>Waiting for upstream fixes</p></article></div></section><section class="wrap" id="support"><h2>Installation &amp; support</h2><div class="grid"><div class="card"><h3>Installation</h3><p>Read the device-specific guide before flashing. Clean installation erases personal data.</p><div class="actions"><a class="btn" href="https://github.com/dewil-dev/evolution_gale_releases/blob/main/INSTALLATION.md">Evolution X guide</a><a class="btn" href="https://github.com/dewil-dev/infinity_gale_releases/blob/main/INSTALLATION.md">Infinity X guide</a><a class="btn" href="https://github.com/dewil-dev/voltage_gale_releases/blob/main/INSTALLATION.md">VoltageOS guide</a></div></div><div class="card"><h3>Optional GApps &amp; root</h3><p>Vanilla builds do not include Google Apps. DerpFest also offers a dedicated GApps edition. Compatible Android 17 GApps and the tested Priestess KernelSU kernel are optional. Check release notes for compatibility; the default kernel remains Mayuri.</p><a class="btn" href="https://t.me/identify_lab">Ask the maintainer ↗</a></div><div class="card"><h3>Report a bug</h3><p>Include your device codename, ROM version, kernel, steps to reproduce and relevant logs. Remove personal information before sharing logs.</p><a class="btn" href="https://t.me/whytezz_roms">Community ↗</a></div><div class="card"><h3>Source &amp; development</h3><p>Device development, kernel fixes and release history.</p><a class="btn" href="https://github.com/dewil-dev/kernel_xiaomi_gale">Kernel source ↗</a></div></div></section><section class="wrap" id="faq"><h2>Frequently asked questions</h2><div class="card"><details><summary>Will installation erase my data?</summary><p>A clean installation requires formatting data. Back up your files first and follow the release-specific guide.</p></details><details><summary>Are Google apps or root included?</summary><p>DerpFest GApps includes Google Apps. Vanilla editions do not. Root is not included in these builds. Check the Telegram release for crDroid details. Check the release guide before installing optional GApps or a root kernel.</p></details><details><summary>Can I relock my bootloader?</summary><p>No. Keep the bootloader unlocked while using these unofficial builds.</p></details><details><summary>How do I collect logs?</summary><p>With USB debugging enabled, reproduce the issue and run:</p><div class="copyline"><code>adb logcat -d &gt; logcat.txt</code><button data-copy="adb logcat -d &gt; logcat.txt">Copy</button></div><p>Remove personal information before sharing.</p></details><details><summary>How do I verify a download?</summary><p>Download the matching SHA-256 file from the same release. Run the following command on Linux, replacing SHA256SUMS with the actual checksum filename if necessary:</p><div class="copyline"><code>sha256sum -c SHA256SUMS</code><button data-copy="sha256sum -c SHA256SUMS">Copy</button></div></details></div></section></main><aside aria-label="Maintainer" class="rail right-rail"><section class="wrap" id="about"><h2>Maintainer</h2><div class="card profile"><img alt="Maintainer avatar" class="avatar" loading="lazy" src="https://github.com/dewil-dev.png?size=240"/><div><h3>dewil-dev</h3><p>I build and maintain custom Android ROMs for Redmi 13C and POCO C65.</p><div class="actions"><a class="btn primary" href="https://github.com/dewil-dev">GitHub ↗</a><a class="btn" href="https://t.me/identify_lab">Telegram ↗</a></div></div></div><p></p></section></aside></div><footer><div class="wrap">© 2026 Whytezz Roms · Independent unofficial builds. Not affiliated with Xiaomi or upstream ROM teams.</div></footer><script>
-const theme=document.querySelector('#theme');try{const saved=localStorage.getItem('whytezz-theme');if([...theme.options].some(o=>o.value===saved))theme.value=saved}catch{}document.documentElement.dataset.theme=theme.value;theme.addEventListener('change',()=>{document.documentElement.dataset.theme=theme.value;try{localStorage.setItem('whytezz-theme',theme.value)}catch{}});
-async function update(id,repo,tag){const base='https://github.com/dewil-dev/'+repo+'/releases/';try{const r=await fetch('https://api.github.com/repos/dewil-dev/'+repo+'/releases/'+(tag?'tags/'+tag:'latest'),{headers:{Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(10000)});if(!r.ok)return false;const d=await r.json();if(d.draft||(!tag&&d.prerelease)||!d.html_url?.startsWith(base+'tag/'))return false;const card=document.getElementById(id);const assets=[];for(const a of d.assets||[]){if(!a.browser_download_url?.startsWith(base+'download/'))continue;const label=a.name.endsWith('.zip')?'Download ROM':a.name==='boot.img'?'Boot':a.name==='dtbo.img'?'DTBO':a.name==='SHA256SUMS'?'Checksums':a.name==='images.sha256sum'?'Image checksums':a.name.endsWith('.zip.sha256sum')?'ROM SHA-256':null;if(!label)continue;const link=document.createElement('a');link.className='asset'+(label==='Download ROM'?' rom':'');link.href=a.browser_download_url;const title=document.createElement('strong');title.textContent=label+' ↓';const size=document.createElement('small');size.textContent=a.size>=1073741824?(a.size/1073741824).toFixed(2)+' GiB':a.size>=1048576?(a.size/1048576).toFixed(0)+' MiB':a.size+' B';link.append(title,size);assets.push(link)}if(!assets.some(a=>a.classList.contains('rom')))return false;assets.sort((a,b)=>Number(b.classList.contains('rom'))-Number(a.classList.contains('rom')));card.querySelector('.assets').replaceChildren(...assets);card.querySelector('.release').href=d.html_url;card.querySelector('.version').textContent=d.tag_name.replace(/^v/,'')+' · Android 17';card.querySelector('.date').textContent='Published '+new Date(d.published_at).toLocaleDateString('en',{dateStyle:'long'});card.querySelector('.notes').textContent=d.body||'See GitHub for full notes.';filterProjects();return true}catch{return false}}
-Promise.all([update('evo','evolution_gale_releases'),update('infinity-stable','infinity_gale_releases','v4.3'),update('lineage','lineage_gale_releases','v24.0-beta.1'),update('superior','superior_gale_releases','v17.0-beta.1'),update('voltage','voltage_gale_releases','v6.4-beta.1'),update('rising','rising_gale_releases','v9-beta.1')]).then(results=>document.querySelector('#sync').textContent=results.every(Boolean)?'Release information synced with GitHub':results.some(Boolean)?'Partially synced · saved links available':'GitHub unavailable · showing saved release links');
+  <div class="view" id="view-rom" hidden></div>
+</main>
 
-const menu=document.querySelector('#menu'),navlinks=document.querySelector('.navlinks');menu.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});navlinks.addEventListener('click',()=>{navlinks.classList.remove('open');menu.setAttribute('aria-expanded','false')});
-function filterProjects(){const q=document.querySelector('#search').value.trim().toLowerCase(),f=document.querySelector('#filter').value;let n=0;document.querySelectorAll('#releases article').forEach(c=>{c.hidden=f==='development'||(f==='beta'&&c.dataset.channel!=='beta')||(f==='stable'&&c.dataset.channel==='beta')||!c.textContent.toLowerCase().includes(q);if(!c.hidden)n++});
-document.querySelector('#stable-heading').hidden =
-    !document.querySelector('#releases article:not([data-channel="beta"]):not([hidden])');
-document.querySelector('#beta-heading').hidden =
-    !document.querySelector('#releases article[data-channel="beta"]:not([hidden])');
-document.querySelectorAll('#roadmap article').forEach(c=>{c.hidden=['release','beta','stable'].includes(f)||!c.textContent.toLowerCase().includes(q)});document.querySelector('#empty').hidden=n>0;document.querySelector('#empty').textContent=f==='development'?'Development projects are listed in the roadmap below.':'No matching releases.'}document.querySelector('#search').addEventListener('input',filterProjects);document.querySelector('#filter').addEventListener('change',filterProjects);document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}catch{b.textContent='Select text to copy'}}));
-</script><nav aria-label="Quick navigation" class="mobile-dock"><a href="#home">⌂<span>Home</span></a><a href="#releases">↓<span>Builds</span></a><a href="#roadmap">≡<span>Roadmap</span></a><a href="#support">?<span>Support</span></a></nav><script id="winter-script">
-(()=>{const root=document.documentElement,btn=document.getElementById('winter-toggle'),snow=document.getElementById('winter-snow'),lights=document.getElementById('winter-lights'),clock=document.getElementById('winter-clock');let enabled=true;try{enabled=localStorage.getItem('whytezz-winter')!=='off'}catch{}const colors=['#ff727f','#ffe19a','#80e6c0','#a7cfff'];for(let i=0;i<24;i++){const el=document.createElement('i');el.style.setProperty('--bulb',colors[i%4]);lights.append(el)}for(let i=0;i<36;i++){const el=document.createElement('i');el.style.cssText=`--x:${Math.random()*100}%;--s:${2+Math.random()*3}px;--o:${.2+Math.random()*.45};--t:${12+Math.random()*15}s;--d:${-Math.random()*27}s`;snow.append(el)}function apply(){root.classList.toggle('winter',enabled);root.classList.toggle('winter-off',!enabled);btn.textContent=enabled?'❄ Winter: on':'❄ Winter: off';btn.setAttribute('aria-pressed',String(enabled))}btn.addEventListener('click',()=>{enabled=!enabled;apply();try{localStorage.setItem('whytezz-winter',enabled?'on':'off')}catch{}});function tick(){let n=Math.max(0,Math.floor((new Date(2027,0,1)-Date.now())/1000));clock.textContent=n===0?'Happy New Year 2027!':`${Math.floor(n/86400)}d ${String(Math.floor(n/3600)%24).padStart(2,'0')}h ${String(Math.floor(n/60)%60).padStart(2,'0')}m ${String(n%60).padStart(2,'0')}s`}apply();tick();setInterval(tick,1000)})();
-</script></body></html>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark sm"><svg><use href="#g-whytezz"/></svg></span>
+      <p>© 2026 Whytezz ROMs · Independent unofficial builds. Not affiliated with Xiaomi or upstream ROM teams.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="https://t.me/whytezz_roms">Telegram</a>
+      <a href="https://github.com/dewil-dev">GitHub</a>
+      <a href="https://github.com/dewil-dev/kernel_xiaomi_gale">Kernel source</a>
+      <a href="https://github.com/dewil-dev/dewil-dev.github.io">Website source</a>
+    </nav>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick navigation">
+  <a href="#/" data-dock="home"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="#roms" data-dock="roms"><svg class="ic"><use href="#i-grid"/></svg><span>ROMs</span></a>
+  <button type="button" data-dock="search" aria-haspopup="dialog" aria-controls="search-dialog"><svg class="ic"><use href="#i-search"/></svg><span>Search</span></button>
+  <a href="#install" data-dock="install"><svg class="ic"><use href="#i-book"/></svg><span>Install</span></a>
+</nav>
+
+<dialog class="palette" id="search-dialog" aria-label="Search">
+  <div class="palette-field">
+    <svg class="ic"><use href="#i-search"/></svg>
+    <input id="palette-input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" placeholder="Search ROMs, downloads and guides…" autocomplete="off" spellcheck="false">
+    <button class="esc" type="button" data-close>Esc</button>
+  </div>
+  <ul class="palette-list" id="palette-list" role="listbox" aria-label="Results"></ul>
+  <p class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></p>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript container">
+    <p><strong>JavaScript is disabled.</strong> Browse all builds directly on GitHub:</p>
+    <p>
+      <a href="https://github.com/dewil-dev/evolution_gale_releases/releases">Evolution X</a> ·
+      <a href="https://github.com/dewil-dev/infinity_gale_releases/releases">Project Infinity X</a> ·
+      <a href="https://t.me/whytezz_files/36?single">crDroid (Telegram)</a> ·
+      <a href="https://github.com/dewil-dev/rising_gale_releases/releases">RisingOS</a> ·
+      <a href="https://github.com/dewil-dev/derpfest_gale_releases/releases">DerpFest</a> ·
+      <a href="https://github.com/dewil-dev/voltage_gale_releases/releases">VoltageOS</a> ·
+      <a href="https://github.com/dewil-dev/superior_gale_releases/releases">SuperiorOS</a> ·
+      <a href="https://github.com/dewil-dev/lineage_gale_releases/releases">LineageOS</a>
+    </p>
+  </div>
+</noscript>
+</body>
+</html>

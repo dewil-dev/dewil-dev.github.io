@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Whytezz ROMs</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<script>
+  // Pretty links such as /rom/evolution-x are forwarded to the in-page router (#/rom/evolution-x).
+  (function () {
+    var m = location.pathname.match(/^\/(?:roms?)\/([a-z0-9-]+)(?:\/([^/]+))?\/?$/i);
+    if (m) location.replace('/#/rom/' + m[1].toLowerCase() + (m[2] ? '/' + m[2] : ''));
+  })();
+</script>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #000; color: #f3f3f5; font: 15px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; padding: 24px; }
+  h1 { font-size: 28px; letter-spacing: -.03em; margin: 0 0 8px; }
+  p { color: #a3a3ad; margin: 0 0 24px; }
+  a { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 12px; background: #f3f3f5; color: #000; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>This page does not exist. All ROM downloads are on the home page.</p>
+    <a href="/">Go to Whytezz ROMs</a>
+  </main>
+</body>
+</html>
