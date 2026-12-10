@@ -87,12 +87,11 @@ test('search, filters and sorting', () => {
   assert.deepEqual(st({ channel: 'release' }).sort(), ['crdroid', 'evolution-x', 'infinity-x']);
   assert.equal(st({ channel: 'beta' }).length, 5);
   assert.deepEqual(st({ variants: new Set(['gapps']) }), ['derpfest']);
-  assert.deepEqual(st({ source: new Set(['telegram']) }), ['crdroid']);
-  assert.equal(st({ kernel: new Set(['4.19']) }).length, 7);
+  assert.deepEqual(st({ source: new Set(['telegram']) }), []);
+  assert.equal(st({ kernel: new Set(['4.19']) }).length, 8);
   assert.equal(st({ android: new Set(['17']) }).length, 8);
   const newest = L.sortRoms(list, 'newest').map((r) => r.id);
-  assert.equal(newest[0], 'infinity-x');
-  assert.equal(newest.at(-1), 'crdroid'); // no date published
+  assert.equal(newest[0], 'crdroid');
   const rec = L.sortRoms(list, 'recommended').map((r) => L.romFacets(r).channel);
   assert.deepEqual(rec, [...rec].sort((a, b) => L.CHANNELS[a].order - L.CHANNELS[b].order));
   const size = L.sortRoms(list, 'size').map((r) => L.romFacets(r).bytes);
@@ -248,4 +247,15 @@ test('sync summary wording', () => {
   assert.equal(summarizeSync([{ state: 'fresh' }, { state: 'cached' }]).text, 'Synced with GitHub');
   assert.match(summarizeSync([{ state: 'fresh' }, { state: 'stale', reason: 'rate-limit', resetAt: 1 }]).text, /rate limit/);
   assert.match(summarizeSync([{ state: 'unavailable', reason: 'network' }]).text, /GitHub unavailable/);
+});
+
+test('crDroid 13.2 is the current GitHub release', () => {
+  const rom = roms().find(r => r.id === 'crdroid');
+  assert.deepEqual(rom.current, ['v13.2']);
+  const rel = rom.releases.get('v13.2');
+  assert.equal(rel.channel, 'release');
+  assert.equal(rel.variant, 'vanilla');
+  assert.equal(L.primaryDownload(rel).url,
+    'https://github.com/dewil-dev/crdroid_gale_releases/releases/download/v13.2/crDroidAndroid-17.0-20261209-gale-v13.2.zip');
+  assert.ok(rom.releases.has('telegram-13'));
 });

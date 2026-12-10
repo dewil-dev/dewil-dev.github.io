@@ -31,7 +31,7 @@ export const SITE = {
   soc: 'MediaTek Helio G85',
   android: '17',
   kernel: 'Linux 4.19.325',
-  snapshot: '2026-12-07',
+  snapshot: '2026-12-10',
 };
 
 const GH = (repo) => `https://github.com/dewil-dev/${repo}`;
@@ -456,12 +456,111 @@ export const ROMS = [
     name: 'crDroid',
     glyph: 'crdroid',
     color: '#6fd0ff',
-    repo: null,
-    track: 'static',
-    tagline: 'Custom Android experience · distributed through Telegram.',
+    repo: 'crdroid_gale_releases',
+    track: 'auto',
+    tagline: 'Custom Android experience · tested Android 17 release.',
     guide: null,
-    current: ['telegram-13'],
+    current: ['v13.2'],
     releases: [
+      {
+        "tag": "v13.2",
+        "title": "crDroid 13.2 | Android 17 | Release",
+        "version": "13.2",
+        "label": "Release",
+        "channel": "release",
+        "variant": "vanilla",
+        "published": "2026-12-09T16:05:37Z",
+        "buildDate": "2026-12-09",
+        "android": "17",
+        "kernel": "Linux 4.19.325 Mayuri",
+        "spl": "2026-12",
+        "buildType": "Unofficial",
+        "summary": "Tested Android 17 release with working biometrics, VoLTE and customized system updater.",
+        "changelog": [
+          {
+            "title": "Device changelog",
+            "items": [
+              "Updated to crDroid 13.2.",
+              "December 2026 security patch.",
+              "Custom maintainer information in Settings.",
+              "Customized system updater with Telegram integration.",
+              "Local ZIP update support."
+            ]
+          }
+        ],
+        "working": [
+          "Fingerprint and Face Unlock",
+          "NFC and VoLTE",
+          "Wi-Fi and Bluetooth",
+          "Camera",
+          "DT2W and DT2S",
+          "Screenshot saving",
+          "SELinux Enforcing"
+        ],
+        "compatibility": [
+          "GApps tested and working.",
+          "KernelSU tested and working."
+        ],
+        "notes": [
+          "Vanilla build without preinstalled GApps or root.",
+          "Disable background blur if you experience UI lag.",
+          "Clean installation recommended.",
+          "Back up your data before flashing.",
+          "Do not relock the bootloader.",
+          "Signed with AOSP test keys."
+        ],
+        "knownIssues": [],
+        "knownIssuesNote": "None reported during testing.",
+        "credits": [
+          "crDroid Team",
+          "LineageOS Team",
+          "Mayuri-Chan",
+          "Chizuui"
+        ],
+        "screenshots": "https://t.me/whytezz_files/58",
+        "assets": [
+          {
+            "name": "boot.img",
+            "size": "64.00 MB",
+            "sha256": "67bfc8105a41a05154d31349ca77f865686939679bd6b23d67ad57c0f41c5bb0"
+          },
+          {
+            "name": "crdroid132-source-backup.tar.gz",
+            "size": "43.65 MB",
+            "sha256": "695c4de1c2bfab3bb63b4c3b9da0960bf2c8e609f728b8919622fdae05867cc7"
+          },
+          {
+            "name": "crDroidAndroid-17.0-20261209-gale-v13.2.zip",
+            "size": "1.22 GB",
+            "sha256": "1d2d2baff39e33bfc8618ff360493dab8cd25ffb339ebd4b2c2a9fbaeb5345e9"
+          },
+          {
+            "name": "dtbo.img",
+            "size": "8.00 MB",
+            "sha256": "e36946767c49649c05e3c9c23aa1b6c03f2c55a0af7c159bd06d0e8ac3f66b5c"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": "505 Bytes",
+            "sha256": "fb1a367029bd47cc534abcb48229f0dacdfe7548fdc37e99bb426e7b3f11817a"
+          },
+          {
+            "name": "vbmeta.img",
+            "size": "64.00 KB",
+            "sha256": "bab4946f7c9d18870926b0dfa63848b95aebfed188ee2dee7449745ac5d3f3ff"
+          },
+          {
+            "name": "vbmeta_system.img",
+            "size": "64.00 KB",
+            "sha256": "ca9371d5a8fbd4661f16f191e121c0cd4e0ae1f7f5d3416e0982fc6c10004c9d"
+          },
+          {
+            "name": "vbmeta_vendor.img",
+            "size": "64.00 KB",
+            "sha256": "c0b0abe126e9f44e6f9830c4d7b7c6f6cb37c487d00800a4f4e5a32188cab21e"
+          }
+        ]
+      },
       {
         tag: 'telegram-13',
         title: 'crDroid 13 | Android 17',
